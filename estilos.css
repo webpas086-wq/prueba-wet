@@ -1,6 +1,7 @@
 :root{--bg:#eceae6;--texto:#0b0b0b;--suave:#6b6b6b;--linea:rgba(0,0,0,.14);--ease:cubic-bezier(.22,.8,.3,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
 body{font-family:'Archivo',system-ui,sans-serif;color:var(--texto);background:var(--bg);line-height:1.55;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 62% 38%,#f8f7f4 0,#eceae6 55%,#dedcd6 100%)}
 a{color:inherit;-webkit-tap-highlight-color:transparent}
