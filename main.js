@@ -268,9 +268,9 @@ let motor3d=false;
   const alto=hB+.3+1.02;bot.position.y=-alto/2;
 
   // Dior Sauvage: frasco rectangular de vidrio grueso, líquido azul, collar cromado y tapa negra
-  const matLiq=new T.MeshPhysicalMaterial({color:0x0b3a6b,roughness:.04,metalness:0,clearcoat:1,clearcoatRoughness:.02,transparent:true,opacity:.96,emissive:0x061a33,envMapIntensity:1.1});
-  const matVidrio=new T.MeshPhysicalMaterial({color:0xe3edf6,roughness:.02,metalness:0,clearcoat:1,clearcoatRoughness:.01,transparent:true,opacity:.26,envMapIntensity:1.8,depthWrite:false});
-  const matTapa=new T.MeshPhysicalMaterial({color:0x0a0a0b,roughness:.38,metalness:.1,clearcoat:.55,clearcoatRoughness:.25,envMapIntensity:.9});
+  const matLiq=new T.MeshPhysicalMaterial({color:0x0b3a6b,roughness:.04,metalness:0,clearcoat:1,clearcoatRoughness:.02,transparent:true,opacity:.96,emissive:0x0a2a55,envMapIntensity:.5});
+  const matVidrio=new T.MeshPhysicalMaterial({color:0xe3edf6,roughness:.02,metalness:0,clearcoat:1,clearcoatRoughness:.01,transparent:true,opacity:.18,envMapIntensity:.7,depthWrite:false});
+  const matTapa=new T.MeshPhysicalMaterial({color:0x0a0a0b,roughness:.38,metalness:.1,clearcoat:.55,clearcoatRoughness:.25,envMapIntensity:.4});
   function cajaSv(w,d,h,r,bv){
     const g2=new T.ExtrudeGeometry(rr(w-2*bv,d-2*bv,r),{depth:h-2*bv,bevelEnabled:true,bevelThickness:bv,bevelSize:bv,bevelSegments:8,curveSegments:24});
     g2.rotateX(-Math.PI/2);g2.computeBoundingBox();g2.translate(0,-g2.boundingBox.min.y,0);return g2}
